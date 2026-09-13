@@ -1,0 +1,19 @@
+{
+  "display": {
+    "icon": {"item": "scguns:grandle_og"},
+    "title": {"translate": "advancements.scg2_maid_compat.scg2_reload_ding.title"},
+    "description": {"translate": "advancements.scg2_maid_compat.scg2_reload_ding.description"},
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "requirement": {
+      "trigger": "touhou_little_maid:maid_event",
+      "conditions": {
+        "event": "scg2_reload_ding"
+      }
+    }
+  }
+}

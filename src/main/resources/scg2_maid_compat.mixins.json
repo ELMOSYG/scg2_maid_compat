@@ -1,0 +1,20 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.scg2tlm.elmomod.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "scg2_maid_compat.refmap.json",
+  "client": [
+    "AnimationManagerMixin",
+    "TacCompatMixin",
+    "WaraxeItemMixin"
+  ],
+  "mixins": [
+    "EntityMaidTaskDataInvoker",
+    "GunAttackGoalMixin",
+    "MaidAttackStrafingTaskMixin",
+    "MaidPickupEntitiesTaskMixin",
+    "ProjectileEntityMixin",
+    "LightningProjectileEntityMixin"
+  ]
+}

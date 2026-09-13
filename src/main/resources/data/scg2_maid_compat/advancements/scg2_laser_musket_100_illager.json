@@ -1,0 +1,19 @@
+{
+  "display": {
+    "icon": {"item": "scguns:laser_musket"},
+    "title": {"translate": "advancements.scg2_maid_compat.scg2_laser_musket_100_illager.title"},
+    "description": {"translate": "advancements.scg2_maid_compat.scg2_laser_musket_100_illager.description"},
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "requirement": {
+      "trigger": "touhou_little_maid:maid_event",
+      "conditions": {
+        "event": "scg2_laser_musket_100_illager"
+      }
+    }
+  }
+}
